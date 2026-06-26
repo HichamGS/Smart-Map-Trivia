@@ -1,1 +1,39 @@
-.gitignore
+```
+# Dependencies
+.dart_tool/
+.build/
+.packages
+
+# Generated plugin code
+lib/generated_plugin_registrant.dart
+
+# Flutter/Dart specific
+**/doc/api/
+
+# Build outputs
+**/build/
+**/dist/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
